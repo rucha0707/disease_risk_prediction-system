@@ -242,6 +242,3 @@ This project is intended for **educational purposes only** and should not be use
 
 ---
 
-# Author
-
-Machine Learning Hackathon Project
